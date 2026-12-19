@@ -1,72 +1,111 @@
-<h1 align="center">Hi, I'm Marius 👋</h1>
-
-<h3 align="center">Software Engineer · Java & Spring Boot · Secure Microservices</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/marius-ionut-dejan-6422a8267"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mariusdejan6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=dejanmarius&style=for-the-badge&color=blue&label=Profile+views" alt="Profile views"/>
-</p>
-
----
-
-## 👨‍💻 About me
-
-- 🏦 Software Engineer at **ING Hubs Romania**, building secure fraud-detection microservices with Java 17, Spring Boot and Apache Kafka.
-- 🎓 Master's graduate in **E-Business** (ASE Bucharest, Faculty of Economic Cybernetics, Statistics and Informatics) and holder of a Bachelor's degree in Economic Informatics from the same faculty.
-- 🔐 Passionate about security-by-design and building reliable, well-tested systems.
-- 🌱 Currently deepening my knowledge of event-driven architectures, application security and DevOps practices.
-- 💬 I value clear communication, research and collaborative teams.
-
-## 🛠️ Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift"/>
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="T-SQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</p>
-
-## 🚀 Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🎬 **RateFlix** | Full-stack, IMDb-like movie rating platform with a dynamic, interactive user experience. | Vue.js, Node.js, Firebase |
-| 💼 **Job Journey** | Recruitment platform (Bachelor's thesis) with dedicated portals for employers and job seekers, CV and media storage via Cloudinary, automated workflows via EmailJS, and AI-generated job descriptions with the OpenAI API. | React, Node.js, MongoDB, Tailwind CSS |
-| 📚 **Course Management API** | Backend for courses, teachers and student enrollments, secured with Spring Security (built during ING Hubs Dev School). | Java, Spring Boot, Spring Security, Spring Data, Docker |
-
-> 📌 Add the repository links here once the projects are published and pinned.
-
-## 📜 Certifications
-
-- ✅ GitHub Certified: GitHub Copilot
-- ✅ Blue Security Champions, Secure Flag
-- ✅ Secure Coding Certification
-- ✅ AI Literacy Certification, ING Bank & Hult Ashridge Executive Education
-- ✅ Certified Trainer (Romanian Ministry of Labour and Ministry of Education)
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dejanmarius&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dejanmarius&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Marius Ionut Dejan, Software Engineer" src="assets/banner-dark.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=dejanmarius&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+  <a href="https://www.linkedin.com/in/marius-ionut-dejan-6422a8267"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mariusdejan6@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Location-Bucharest,_Romania-0F172A?style=flat-square" alt="Location">
 </p>
 
----
+<br>
 
-<p align="center"><i>"Make it work, make it right, make it secure."</i> ✨</p>
+## About
+
+Software Engineer at **ING Hubs Romania**, designing secure microservices for fraud detection and real-time data pipelines.
+I hold a **Master's degree in E-Business** and a Bachelor's in Economic Informatics from **ASE Bucharest**.
+I care about clean architecture, security-by-design and systems that stay reliable under pressure.
+
+<br>
+
+## What I work with
+
+<table>
+  <tr>
+    <td width="200"><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/C%23-0F172A?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Architecture &amp; Messaging</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Microservices-0F172A?style=flat-square" alt="Microservices">
+      <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square" alt="REST APIs">
+      <img src="https://img.shields.io/badge/Apache_Kafka-0F172A?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Oracle-0F172A?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle">
+      <img src="https://img.shields.io/badge/T--SQL-0F172A?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL">
+      <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB">
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+      <img src="https://img.shields.io/badge/OpenShift-0F172A?style=flat-square&logo=redhatopenshift&logoColor=EE0000" alt="OpenShift">
+      <img src="https://img.shields.io/badge/Azure_DevOps-0F172A?style=flat-square&logo=azuredevops&logoColor=0078D7" alt="Azure DevOps">
+      <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/Vue.js-0F172A?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS">
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Course Management API</h3>
+      <p>Backend for courses, teachers and student enrollments, secured with Spring Security. Built during ING Hubs Dev School.</p>
+      <sub><b>Java · Spring Boot · Spring Security · Spring Data · Docker</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Job Journey</h3>
+      <p>Full-stack recruitment platform with separate portals for employers and job seekers, Cloudinary media storage, EmailJS workflows and AI-assisted job descriptions via the OpenAI API.</p>
+      <sub><b>React · Node.js · MongoDB · Tailwind CSS</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>RateFlix</h3>
+      <p>Interactive, IMDb-style movie rating platform with a Vue.js frontend, a Node.js backend and Firebase for data.</p>
+      <sub><b>Vue.js · Node.js · Firebase</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Certifications
+
+- **GitHub Certified:** GitHub Copilot
+- **Blue Security Champions**, Secure Flag
+- **Secure Coding** certification
+- **AI Literacy**, ING Bank &amp; Hult Ashridge Executive Education
+- **Certified Trainer**, Romanian Ministry of Labour and Ministry of Education
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marius-ionut-dejan-6422a8267">LinkedIn</a> ·
+  <a href="mailto:mariusdejan6@gmail.com">Email</a>
+</p>
