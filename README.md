@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Marius Ionut Dejan, Software Engineer" src="assets/banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img alt="Marius Ionut Dejan, Software Engineer" src="banner-dark.svg" width="100%">
   </picture>
 </p>
 
